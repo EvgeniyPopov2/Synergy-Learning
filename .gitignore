@@ -1,0 +1,16 @@
+﻿# build artifacts
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.log
+
+# IDE
+.vscode/
+*.sln
+*.vcxproj*
+*.user
+
+# OS junk
+Thumbs.db
+.DS_Store
