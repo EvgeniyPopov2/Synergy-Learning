@@ -1,0 +1,4 @@
+[Database]
+Server=localhost
+Database=PracticeHelpDeskDemo
+UseWindowsAuthentication=1
